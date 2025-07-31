@@ -3,8 +3,13 @@ These commands are generic utility commands for all players, as well as commands
 Table of Contents:
 - [Utility Commands](#utility-commands)
   - [`/meetup`](#meetup)
+  - [`/nominate`](#nominate)
 - [Information Commands](#information-commands)
+  - [`/base_counts`](#base_counts)
+  - [`/resources`](#resources)
 - [Support Commands](#support-commands)
+  - [`/support feedback`](#support-feedback)
+  - [`/support bug_report`](#support-bug_report)
 
 # Utility Commands
 ## `/meetup`
