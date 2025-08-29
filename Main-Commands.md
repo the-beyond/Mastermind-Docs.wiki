@@ -28,7 +28,21 @@ Table of Contents:
 * **Current Game**: The bot will dynamically lookup how many people in the server are currently playing a game, and send the appropriate character counts.
 
 ## `/resources`
+Subcommands: `/resources documentation`, `/resources spreadsheet`, `/resources script_directory`, & `/resources wiki`
+* `/resources documentation`: Get a link to the bot documentation (You are here!)
+* `/resources spreadsheet`: Get the link to Eru's spreadsheet template
+* `/resources script_directory`: Get the link to the script directory
+* `/resources wiki`: Get wiki links for characters and scripts
 
 # Support Commands
 ## `/support feedback`
+Send feedback to the devs
+* Usage: `/support feedback [title] [text]`
+  * [title]: The title of your feedback
+  * [text]: The suggestion or improvement you want to send to the devs
+
 ## `/support bug_report`
+Send a bug report to the devs
+* Usage: `/support bug_report [title] [bug]`
+  * [title]: The title of your issue
+  * [bug]: A brief summary of the error or issue you encountered
